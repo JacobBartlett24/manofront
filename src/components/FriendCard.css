@@ -1,0 +1,105 @@
+.friend-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background 0.12s;
+}
+
+.friend-card:hover {
+  background: var(--bg-hover);
+}
+
+.friend-card--remove {
+  border-left: 2px solid var(--accent);
+}
+
+.friend-card-avatar {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.friend-card-status {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--bg-card);
+}
+
+.friend-card-status--online { background: var(--status-online); }
+.friend-card-status--away   { background: var(--status-away); }
+.friend-card-status--busy   { background: var(--status-busy); }
+.friend-card-status--offline { background: var(--status-offline); }
+
+.friend-card-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.friend-card-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-card-game {
+  font-size: 11px;
+  color: var(--status-online);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-card-state {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.friend-card-btn {
+  flex-shrink: 0;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  border-radius: 3px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.12s, color 0.12s;
+  white-space: nowrap;
+}
+
+.friend-card-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.friend-card-btn--added {
+  border-color: var(--text-muted);
+  color: var(--text-secondary);
+}
+
+.friend-card-btn--added:hover {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #fff;
+}
+
+.friend-card-btn--danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.friend-card-btn--danger:hover {
+  background: var(--danger);
+  color: #fff;
+}
