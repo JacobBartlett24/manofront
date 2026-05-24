@@ -27,9 +27,6 @@ export default function LoginPage() {
           Sign in through Steam
         </button>
 
-        <p className="login-note">
-          Note: Using mock data — no real Steam connection required yet.
-        </p>
       </div>
     </div>
   );

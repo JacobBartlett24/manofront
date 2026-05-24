@@ -7,7 +7,7 @@ import './Dashboard.css';
 type FilterMode = 'all' | 'online' | 'playing';
 
 export default function Dashboard() {
-  const { friends, myList } = useApp();
+  const { friends, myList, createServer } = useApp();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<FilterMode>('all');
 
@@ -92,7 +92,7 @@ export default function Dashboard() {
 
           {myList.length > 0 && (
             <div className="panel-footer">
-              <button className="submit-btn" type="button">
+              <button className="submit-btn" type="button" onClick={createServer}>
                 Create Server with List
               </button>
             </div>
